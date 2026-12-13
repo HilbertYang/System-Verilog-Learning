@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "timezone": "America/Los_Angeles",
-  "last_rtl_commit": "00689456611991c368d0080e54eeca7d4806dc50",
+  "last_rtl_commit": "34c9dd44738296b6ad4d04e1a3d1d5a2e5cbde8b",
   "scope": {
     "roots": [
       "IP"
@@ -25,14 +25,14 @@
     "chart_days": 30
   },
   "current": {
-    "files": 48,
-    "code_lines": 2496,
-    "physical_lines": 2870
+    "files": 49,
+    "code_lines": 2519,
+    "physical_lines": 2896
   },
   "history": {
-    "added": 2911,
+    "added": 2937,
     "deleted": 41,
-    "commits": 31,
+    "commits": 32,
     "daily": [
       {
         "date": "2026-04-30",
@@ -207,16 +207,16 @@
         "added": 54,
         "deleted": 0,
         "commits": 1
+      },
+      {
+        "date": "2026-12-13",
+        "added": 26,
+        "deleted": 0,
+        "commits": 1
       }
     ]
   },
   "recent": [
-    {
-      "date": "2026-11-13",
-      "added": 0,
-      "deleted": 0,
-      "commits": 0
-    },
     {
       "date": "2026-11-14",
       "added": 49,
@@ -390,6 +390,12 @@
       "added": 0,
       "deleted": 0,
       "commits": 0
+    },
+    {
+      "date": "2026-12-13",
+      "added": 26,
+      "deleted": 0,
+      "commits": 1
     }
   ],
   "files": [
@@ -472,6 +478,11 @@
       "path": "IP/divider_sum/div_sum_speed_max.sv",
       "physical_lines": 88,
       "code_lines": 73
+    },
+    {
+      "path": "IP/edge_detector/edge_detector.sv",
+      "physical_lines": 26,
+      "code_lines": 23
     },
     {
       "path": "IP/fifo/asy_fifo/async_fifo.sv",
